@@ -27,10 +27,23 @@
 				}
 			},
 			{
-				"name": "ForEach1",
+				"name": "ForEach1table",
 				"type": "ForEach",
-				"dependsOn": [],
-				"userProperties": []
+				"dependsOn": [
+					{
+						"activity": "LKUP_SQL_WATERMARK",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@activity('LKUP_SQL_WATERMARK').output.value\n",
+						"type": "Expression"
+					}
+				}
 			}
 		],
 		"annotations": []
