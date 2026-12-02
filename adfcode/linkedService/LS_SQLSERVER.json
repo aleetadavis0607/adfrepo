@@ -8,10 +8,10 @@
 			"server": "localhost\\SQLEXPRESS",
 			"database": "sqlmigration",
 			"encrypt": "mandatory",
-			"trustServerCertificate": false,
+			"trustServerCertificate": true,
 			"authenticationType": "SQL",
 			"userName": "adfuser",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIxOWJkNmZlYi02NDMwLTRmYzEtYWYwZC1jMmQzYjllODQyYmUiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJhMzQyZWMxZi0zM2UwLTRhODItODA4Ni0zNjRiM2EwZTBkZDQiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "integrationRuntime1",
